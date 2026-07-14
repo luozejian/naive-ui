@@ -1,0 +1,28 @@
+CHANGELOG.en-US.md
+  s_366b0aa193e9cd::t_46968c27056da0 37
+CHANGELOG.zh-CN.md
+  s_366b0aa193e9cd::t_fc378cd55e2376 37
+src/menu/src/Menu.tsx
+  s_366b0aa193e9cd::t_773d576b0b4097 625,629,638
+src/menu/tests/Menu.spec.tsx
+  s_366b0aa193e9cd::t_41fe92d0219832 524-551
+  s_366b0aa193e9cd::t_d06fc0e676eec3 500-523
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "2d01e59947a2aef7a21ed2e031f77f05cc7aca1a",
+  "prompts": {},
+  "sessions": {
+    "s_366b0aa193e9cd": {
+      "agent_id": {
+        "tool": "trae",
+        "id": "6a55e8b4715a6bb5d0e64e4b",
+        "model": "gpt-5.4__dev"
+      },
+      "human_author": null
+    }
+  },
+  "attestation_metadata": {},
+  "remote_transcripts": {}
+}
